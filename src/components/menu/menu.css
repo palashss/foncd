@@ -1,0 +1,29 @@
+.em{
+    height: 80px;
+    
+}
+
+.Menu_bg {
+  background-color: #6266d6 !important;
+}
+.Menu_bg .nv a{
+    color: #01052a !important;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    padding: 0 22px !important;
+}
+.Menu_bg .but a{
+    border: 3px solid rgb(76, 86, 111);
+    padding: 10px 20px !important;
+    border-radius: 30px;
+    background-color: transparent;
+    color: #d5eaf7;
+    margin: 0 20px;
+}
+.Menu_bg .but a:hover {
+    background-color:#afb8e49b;
+    transition: .4s;
+    color: black;
+    border: 3px solid black;
+}

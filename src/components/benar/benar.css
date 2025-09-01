@@ -1,0 +1,27 @@
+.ban {
+      background-color:#6266d6;    
+      height: 450px;
+    
+}
+
+.ban-tex{
+    padding-top: 98px;
+    color: white;
+    font-family: "Poppins", sans-serif;
+
+}
+.ban-tex h3{
+    font-size: 32px;
+  
+}
+.ban-tex h1{
+    margin-bottom: 30px;
+    line-height: 70px;
+}
+
+.b-i{
+    height:500px;
+
+    padding-bottom: 80px;
+    padding-left: 40%;
+}
